@@ -1,0 +1,1 @@
+{"geometry":{"D":150,"Do":45,"Du":23,"Do_outer":92},"target":220000,"tol":0.03,"cap":220000,"min_det":0.6,"min_sj":0.6,"max_ar":20,"growth":1.03,"trials":6,"flow":{"rho_kg_m3":1000,"mu_Pa_s":0.001,"u_tau_m_s":0.3,"yplus":30}}

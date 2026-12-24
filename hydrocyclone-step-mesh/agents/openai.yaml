@@ -1,0 +1,13 @@
+interface:
+  display_name: 水力旋流器 STEP 智能划网格
+  short_description: 读取 STEP 几何和运行工况，生成并验证旋流器六面体网格脚本
+  default_prompt: 使用 $hydrocyclone-step-mesh 根据我的 STEP 文件、结构参数和运行工况，生成可复现的网格脚本并比较候选网格。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
